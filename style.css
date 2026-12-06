@@ -1,0 +1,411 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff8fb;
+    color: #49333e;
+}
+
+/* LOGIN PAGE */
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg,#f8c7dc,#fff0f6,#f5d5e5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px #b85c8730;
+    text-align: center;
+}
+
+.login-card h1 {
+    color: #d45d91;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.welcome {
+    color: #a77a90;
+    margin-bottom: 25px;
+}
+
+.auth-tabs {
+    display: flex;
+    background: #fce8f0;
+    padding: 5px;
+    border-radius: 25px;
+    margin-bottom: 25px;
+}
+
+.auth-tabs button {
+    width: 50%;
+    padding: 11px;
+    border: none;
+    background: transparent;
+    color: #b94f80;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.auth-tabs button.selected {
+    background: #d65f95;
+    color: white;
+}
+
+.login-card h2 {
+    color: #9f466e;
+    margin-bottom: 20px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #edc3d6;
+    border-radius: 12px;
+    outline: none;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 14px;
+    background: #d65f95;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.auth-footer {
+    margin-top: 25px;
+    color: #b98da2;
+    font-size: 12px;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 15px #e9b9ce55;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #d45d91;
+}
+
+nav a {
+    text-decoration: none;
+    color: #654454;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #db6298;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.user-menu span {
+    color: #b94f80;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.user-menu button {
+    border: none;
+    background: #d65f95;
+    color: white;
+    padding: 9px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.cart {
+    background: #f9d8e7;
+    color: #b8467b;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    margin: 35px auto;
+    width: 88%;
+    min-height: 340px;
+    border-radius: 25px;
+    background: linear-gradient(110deg,#f5c4d8,#fce5ee);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px;
+    gap: 20px;
+}
+
+.hero-text {
+    max-width: 450px;
+}
+
+.hero-text small {
+    color: #b14e7c;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #773b57;
+    margin: 15px 0;
+}
+
+.hero p {
+    line-height: 1.7;
+    color: #795365;
+}
+
+.hero img {
+    width: 42%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 23px;
+    background: #d65f95;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* BOOK COLLECTION */
+section {
+    padding: 35px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-title h2 {
+    color: #b94f80;
+    font-size: 28px;
+}
+
+.section-title p {
+    color: #9d7789;
+    margin-top: 8px;
+}
+
+.search-box {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto 25px;
+    padding: 13px 18px;
+    border: 1px solid #edc3d6;
+    border-radius: 25px;
+    outline: none;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.categories button {
+    border: none;
+    background: #f9e0eb;
+    color: #a44774;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.categories button.active,
+.categories button:hover {
+    background: #d65f95;
+    color: white;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.book-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #e9b9ce55;
+    transition: .3s;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+}
+
+.book-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.book-info {
+    padding: 15px;
+}
+
+.book-info h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+    color: #744357;
+}
+
+.book-info p {
+    color: #a47d90;
+    font-size: 13px;
+}
+
+.price {
+    color: #d0528b;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.buy-btn {
+    width: 100%;
+    background: #e477a6;
+    border: none;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background: #c94f85;
+}
+
+/* ABOUT */
+.about {
+    background: #fce8f0;
+    text-align: center;
+    border-radius: 25px;
+    margin: 25px 7%;
+    padding: 45px 25px;
+}
+
+.about h2 {
+    color: #b94f80;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #795365;
+}
+
+/* FOOTER */
+footer {
+    background: #d96c9d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* RESPONSIVE */
+@media(max-width:800px) {
+    .book-list {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+@media(max-width:600px) {
+    header {
+        padding: 15px 4%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    nav a {
+        margin-left: 6px;
+        font-size: 11px;
+    }
+
+    .user-menu button {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    .user-menu span {
+        font-size: 10px;
+    }
+
+    .book-list {
+        gap: 12px;
+    }
+
+    .book-card img {
+        height: 175px;
+    }
+}
